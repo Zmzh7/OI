@@ -1,2 +1,2 @@
-# oi-contests
+# oi
 信竞生瞎搞的
