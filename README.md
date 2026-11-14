@@ -1,2 +1,2 @@
 # OI
-信竞生瞎搞的
+A repository used by a Chinese competitive programming student.
